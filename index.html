@@ -16,6 +16,8 @@
     th,td{border-bottom:1px solid #e2e8f0;padding:9px;text-align:left}
     th{background:#f8fafc}
     footer{text-align:center;color:#64748b;font-size:12px}
+    label{background: #c8c8c8;border: 1px solid black}
+    input{background: #e2ecf9;border: 1px solid black}
     #menu ul li{display:block;background: #d9e2ed;text-align: center;padding: 5px}
 
     </style>
@@ -30,7 +32,6 @@
         <div>
         <p>1. 사진넣고, 하이퍼링크 추가하기</p>
         <img src="images/redfox.png" alt="내 사진">
-        <img src="images/nav.png" alt="nav css">
         <a href="https://www.youtube.com/watch?v=JNm6AQMMmFA" target="_blank"><img src="images/rooftopcat.png" alt="옥냥이 유튜브 바로가기"></a>
         </div>
         <p>2.header 넣고, hr로 줄긋기, style 나누기</p>
@@ -41,12 +42,13 @@
         
         <ul>
             <li><a href="#">메인 홈으로</a></li>
-            <li><a href="#3">3.링크 만들기~</a></li>
+            <li><a href="#3">3.링크 만들기</a></li>
+            <li><a href="#7">7.폼 만들기</a></li>
         </ul>
     </nav>
     <main>
         <section>
-            <article>
+        <article>
         <p id="3">3.리스트 만들고 여기도 하이퍼링크 추가. 순번을 만드려면 ordered list 사용</p>
         <ul>
             바로가기
@@ -105,21 +107,70 @@
                 <!--rowspan-->
                 <td>30</td>
                 <td>10%</td>
-                <td>마법사 될 확률 90%라고 예측됨.</td>
+                <td>마법사도 될 수 없는 슬픈 남호</td>
             </tr>
         </table>
         </article>
         </div>
         <article>
-        <p id="5">5.오디오/영상 집어넣기 (이것도 공유가 되겠지)</p>
+        <p id="5">5.오디오/영상 집어넣기 (이거 들어봐 개지려)</p>
         <video width="854" height="480" controls autoplay loop>
-            <source src="videos/The Flame of Love.mp4" type="video/mp4">
+            <source src="videos/pig.mp4" type="video/mp4">
             해당 브라우저에서는 지원하지 않아요
         </video>
         </article>
         </section>
-        <p>6.div 태그나 span 태그로 영역 나누고 레이아웃 만들기:<br>
-        article로 나눔.</p>
+        <section>
+            <article>
+                <p>6.div 태그나 span 태그로 영역 나누고 레이아웃 만들기:<br>
+                article로 나눔.</p>
+                <h3 id="7">폼 입력하기</h3>
+                <form name="profile" action="submit.js" method="post" autocomplete="on">
+                <p>아직 서버 그런건 몰라서 입력값이 어디로 가지는 않음. 가는척만 함.</p>
+                <h4>회원가입</h4>
+                <fieldset id="login">
+                <legend>Log-In</legend>
+                <label>아이디:<input type="text" id="ID" name="username" placeholder="ID" required><br></label>
+                <datalist id="ID">
+                    <option value="redfox">
+                    <option value="그외엔 수동입력 바람" disabled>
+                </datalist>
+                <label>비밀번호:<input type="password" name="password" placeholder="8자 이상 20자 이하의 비밀번호를 정해주세요" maxlength="20" required></label>
+                <button onclick="alert('제출 완료!')">submit</button>
+                </fieldset>
+
+                <h4>설문조사</h4>
+                <h5>1.당신은 노래방을 얼마나 즐겨 이용하시나요</h5>
+                <label>매우 자주 이용함<input type="radio" name="s1" value="pp"></label>
+                <label>자주 이용함<input type="radio" name="s1" value="p"></label>
+                <label>가끔 이용함<input type="radio" name="s1" value="n"></label>
+                <input id="s1n" type="radio" name="s1" value="m"/>
+                <label for="s1n">선호하지 않음</label>
+                <h5>2.당신이 즐겨 부르는 장르를 모두 골라주세요</h5>
+                <label>인디/발라드<input type="checkbox" name="s2" value="b"></label>
+                <label>K-pop<input type="checkbox" name="s2" value="kp"></label>
+                <label>pop<input type="checkbox" name="s2" value="p"></label>
+                <label>J-pop<input type="checkbox" name="s2" value="jp"></label>
+                <label>랩/기타<input type="checkbox" name="s2" value="r"></label>
+                <h5>3.자주 부르는 노래를 적어주세요</h5>
+                <textarea rows="5" cols="40" name="s3" placeholder="3곡 이상 적어주세요"></textarea>
+                <h5>4.본인의 학번을 골라주세요</h5>
+                <label><input type="range" name="s4" min="20" max="27">학번</label>
+                <p>아니 이거 값이 안보이잖아</p>
+                <h5>5.과잠 사이즈를 선택해주세요</h5>
+                <select name="s5" size="3">
+                    <option value="s">S (+0원)</option>
+                    <option value="m">M (+0원)</option>
+                    <option value="l" disabled>L (+2,000원)</option>
+                    <option value="xl" >XL (+4,000원)</option>
+                </select>
+                <button type="reset">Reset</button>
+                <button type="button">Submit!</button>
+                </form>
+            <p>어 오케이 html 기본 완료</p>
+            </article>
+        </section>
+        
     </main>
 </body>
 <footer>
