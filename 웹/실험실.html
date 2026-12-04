@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <style>
+    *{box-sizing:border-box}
+    body{margin:15;background:#f1f5f9;color:#172033;font:15px/1.65 system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif}
+    main{max-width:1080px;margin:auto;padding:36px 24px}
+    header,.summary,.question{background:white;border:1px solid #d9e2ed;border-radius:14px;padding:24px;margin-bottom:22px}
+    h1{font-size:26px;margin:4px 0}
+    h2{font-size:22px}
+    h3{font-size:17px;margin:0}
+    article{background: #aec2dd;border: 2px solid lightgreen;border-radius: 14px;padding: 12px;margin-bottom: 20px;}
+    div{background: #f1f5f9;border: 1px slateblue}
+    p{background: lightcyan;}
+    a{color:#1d4ed8;background:rgb(200, 227, 237)}
+    table{border-collapse:collapse;width:100%;margin:12px 0;border: 1px solid skyblue;}
+    th,td{border-bottom:1px solid #e2e8f0;padding:9px;text-align:left}
+    th{background:#f8fafc}
+    footer{text-align:center;color:#64748b;font-size:12px}
+    #menu ul li{display:block;background: #d9e2ed;text-align: center;padding: 5px}
+
+    </style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redfox's Laboratory</title>
+</head>
+<body>
+    <header>
+        <h2><strong>redfox</strong><em>'s Laboratory</em></h2>
+        <div>
+        <p>1. 사진넣고, 하이퍼링크 추가하기</p>
+        <img src="redfox.png" alt="내 사진">
+        <img src="nav.png" alt="nav css">
+        <a href="https://www.youtube.com/watch?v=JNm6AQMMmFA" target="_blank"><img src="rooftopcat.png" alt="옥냥이 유튜브 바로가기"></a>
+        </div>
+        <p>2.header 넣고, hr로 줄긋기, style 나누기</p>
+        <hr>
+    </header>
+    <nav id="menu" aria-label="목차">
+        <p>이건 어떻게 쓰는거야 nav</p>
+        
+        <ul>
+            <li><a href="#">메인 홈으로</a></li>
+            <li><a href="#3">3.링크 만들기~</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <article>
+        <p id="3">3.리스트 만들고 여기도 하이퍼링크 추가. 순번을 만드려면 ordered list 사용</p>
+        <ul>
+            바로가기
+            <li>
+                대학교
+                <ul>
+                    <li><a href="https://etl.snu.ac.kr/" target="_blank">ETL</a></li>
+                    <li><a href="https://my.snu.ac.kr/login.jsp" target="_blank">mySNU</a></li>
+                </ul>
+            </li>
+            <li>
+                기타
+                <ul>
+                    <dl>
+                        <dt><a href="https://youtube.com" target="_blank">유튜브</a></dt>
+                        <dd>유튜브로 가는 링크를 description list로 바꿔본 것. 그래서 얘는 왼쪽 점이 없음.</dd>
+                    </dl>
+                    <li><a href="https://youtube.com" target="_blank">유튜브</a></li>
+                    <li><a href="https://map.naver.com" target="_blank">네이버지도</a></li>
+                </ul>
+            </li>
+        </ul>
+        </article>
+        <div>
+        <article>
+        <p id="#4">4.표 그리기 뭐이리 귀찮음? style은 여기도 베껴다 썼음.</p>
+        <table>
+            <caption>남호의 연애가능성 예측</caption>
+            <!--주석 적는법-->
+            <!--tr:행, th:제목열 td: 일반열-->
+            <tr>
+                <th>인물</th>
+                <th>나이</th>
+                <th>확률</th>
+                <th>이유</th>
+            </tr>
+            <tr>
+                <th rowspan="4">남호</th>
+                <td>17</td>
+                <td>50%</td>
+                <td>그 즈음에 했던걸로 봐선, 가능성은 있었나봄. 운이 좋았던 것으로 사료됨.</td>
+            </tr>
+            <tr>
+                <!--rowspan-->
+                <td>20</td>
+                <td>30%</td>
+                <td>대학 입학 후 남호의 암흑기 시작</td>
+            </tr>
+            <tr>
+                <!--rowspan-->
+                <td>23</td>
+                <td>20%</td>
+                <td>현재 모습을 보아하니, 가망없음</td>
+            </tr>
+            <tr>
+                <!--rowspan-->
+                <td>30</td>
+                <td>10%</td>
+                <td>마법사 될 확률 90%라고 예측됨.</td>
+            </tr>
+        </table>
+        </article>
+        </div>
+        <article>
+        <p id="#5">5.오디오/영상 집어넣기 (이것도 공유가 되겠지)</p>
+        <video width="854" height="480" controls autoplay loop>
+            <source src="The Flame of Love.mp4" type="video/mp4">
+            해당 브라우저에서는 지원하지 않아요
+        </video>
+        </article>
+        </section>
+        <p>6.div 태그나 span 태그로 영역 나누고 레이아웃 만들기:<br>
+        article로 나눔.</p>
+    </main>
+</body>
+<footer>
+    <p>&copy; <strong>레드팍스 연구소</strong> 무단 전재와 복제를 금지합니다</p>
+</footer>
+</html>
