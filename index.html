@@ -2,23 +2,24 @@
 <html lang="ko">
     <style>
     *{box-sizing:border-box}
-    body{margin:15;background:#f1f5f9;color:#172033;font:15px/1.65 system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif}
-    main{max-width:1080px;margin:auto;padding:36px 24px}
-    header,.summary,.question{background:white;border:1px solid #d9e2ed;border-radius:14px;padding:24px;margin-bottom:22px}
-    h1{font-size:26px;margin:4px 0}
-    h2{font-size:22px}
-    h3{font-size:17px;margin:0}
+    body{margin:15;background:#f1f5f9;color:#172033;font:15px/1.65 system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif;}
+    main{max-width:1080px;margin:auto;padding:36px 24px;}
+    header,.summary,.question{background:white;border:1px solid #d9e2ed;border-radius:14px;padding:24px;margin-bottom:22px;}
+    h1{font-size:26px;margin:4px 0;}
+    h2{font-size:22px;}
+    h3{font-size:17px;margin:0;}
     article{background: #aec2dd;border: 2px solid lightgreen;border-radius: 14px;padding: 12px;margin-bottom: 20px;}
-    div{background: #f1f5f9;border: 1px slateblue}
+    div{background: #f1f5f9;border: 1px slateblue;}
     p{background: lightcyan;}
-    a{color:#1d4ed8;background:rgb(200, 227, 237)}
+    a{color:#1d4ed8;background:rgb(200, 227, 237); text-decoration: none;}
+    a:hover{background-color: #64748b; }
     table{border-collapse:collapse;width:100%;margin:12px 0;border: 1px solid skyblue;}
-    th,td{border-bottom:1px solid #e2e8f0;padding:9px;text-align:left}
-    th{background:#f8fafc}
-    footer{text-align:center;color:#64748b;font-size:12px}
-    label{background: #c8c8c8;border: 1px solid black}
-    input{background: #e2ecf9;border: 1px solid black}
-    #menu ul li{display:block;background: #d9e2ed;text-align: center;padding: 5px}
+    th,td{border-bottom:1px solid #e2e8f0;padding:9px;text-align:left; background: #f8fafc;}
+    th{background:#c8c8c8;}
+    footer{text-align:center;color:#64748b;font-size:12px;}
+    label{background: #c8c8c8;border: 1px solid black;}
+    input{background: #e2ecf9;border: 1px solid black;}
+    #menu ul, menu li{display:block;background: #d9e2ed;text-align: center;padding: 5px;}
 
     </style>
 <head>
@@ -31,7 +32,7 @@
         <h2><strong>redfox</strong><em>'s Laboratory</em></h2>
         <div>
         <p>1. 사진넣고, 하이퍼링크 추가하기</p>
-        <img src="images/redfox.png" alt="내 사진">
+        <img src="images/redfox.png" alt="내 사진" width="125" height="117" >
         <a href="https://www.youtube.com/watch?v=JNm6AQMMmFA" target="_blank"><img src="images/rooftopcat.png" alt="옥냥이 유튜브 바로가기"></a>
         </div>
         <p>2.header 넣고, hr로 줄긋기, style 나누기</p>
@@ -41,12 +42,16 @@
         <p>이건 어떻게 쓰는거야 nav</p>
         
         <ul>
-            <li><a href="#">메인 홈으로</a></li>
+            <li><a href="./csslab.html" target="_blank" style="background: lightgreen;"> <strong style="color: #172033;">@신규 기능!@</strong> 버튼 연구소로 이동</li>
+            <li><a href="log.html" target="_blank" style="background: lightgreen;"><strong style="color: #172033;">@신규 페이지!@</strong> 수정 Log를 확인</a>
+            </li>
+                <li><a href="#">메인 홈으로</a></li>
             <li><a href="#3">3.링크 만들기</a></li>
             <li><a href="#7">7.폼 만들기</a></li>
         </ul>
     </nav>
     <main>
+        <!--3~6-->
         <section>
         <article>
         <p id="3">3.리스트 만들고 여기도 하이퍼링크 추가. 순번을 만드려면 ordered list 사용</p>
@@ -120,6 +125,7 @@
         </video>
         </article>
         </section>
+        <!--7~-->
         <section>
             <article>
                 <p>6.div 태그나 span 태그로 영역 나누고 레이아웃 만들기:<br>
